@@ -94,7 +94,7 @@ footer :focus-visible{outline-color:var(--papel)}
 <div id="barra" hidden><div class="ancho"><p id="detalle" aria-live="polite"></p><button class="quitar" id="quitar">Quitar último</button><button class="boton" id="pedir"></button><p id="aviso" role="status" hidden></p></div></div>
 <script>
 // Cuando haya numero de WhatsApp, ponerlo aqui con 51 delante, sin espacios. Ejemplo: '51999999999'
-const WHATSAPP='';
+const WHATSAPP='51963831356';
 const T=[["12 onz", 4], ["14 onz", 6], ["16 onz", 8], ["1 litro", 18]];let tam=0,toques=[];
 const $=q=>document.querySelector(q);
 const grupos=()=>{const m=new Map();toques.forEach(x=>{const k=x.s+', '+T[x.t][0];m.set(k,(m.get(k)||0)+1)});return[...m].map(([k,n])=>n+' '+k)};
